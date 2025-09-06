@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "text": "escuchar las clases",
+    "created_at": "2025-09-06 15:28",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "text": "morir en clases",
+    "created_at": "2025-09-06 15:29",
+    "completed": true
+  }
+]
